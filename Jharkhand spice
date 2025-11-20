@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>झारखंड स्पाइस - असली स्वाद</title>
+    <style>
+        /* CSS स्टाइलिंग यहाँ आएगी */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #8B0000; /* गहरा लाल - मसाले का रंग */
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav {
+            background-color: #A52A2A; /* भूरा-लाल */
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: inline-block;
+        }
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .spice-card {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌶️ झारखंड स्पाइस 🌿</h1>
+        <p>प्रकृति का स्वाद, सीधे आपकी रसोई में।</p>
+    </header>
+
+    <nav>
+        <a href="#home">होम</a>
+        <a href="#products">उत्पाद</a>
+        <a href="#about">हमारे बारे में</a>
+        <a href="#contact">संपर्क करें</a>
+    </nav>
+
+    <div class="container" id="home">
+        <h2>🔥 झारखंड के मसालों की ताज़गी महसूस करें!</h2>
+        <p>हम झारखंड के खेतों से सीधे लाए गए सबसे उच्च गुणवत्ता वाले, जैविक और ताज़ा मसाले प्रदान करते हैं। हमारे मसालों के साथ अपने व्यंजनों को एक अनोखा स्वाद दें।</p>
+        [attachment_0](attachment)
+    </div>
+
+    <div class="container" id="products">
+        <h2>उत्पाद - हमारी विशेष रेंज</h2>
+        
+        <div class="spice-card">
+            <h3>हल्दी (Turmeric) 🥇</h3>
+            <p>झारखंड की विशेष **गाढ़ी हल्दी**, जिसका रंग गहरा और खुशबू लाजवाब होती है। स्वास्थ्य के लिए उत्तम।</p>
+        </div>
+
+        <div class="spice-card">
+            <h3>लाल मिर्च (Red Chili) 🌶️</h3>
+            <p>तीखी और रंगदार **लाल मिर्च**, जो आपके करी को बेहतरीन रंग और स्वाद देती है।</p>
+        </div>
+
+        <div class="spice-card">
+            <h3>गरम मसाला (Garam Masala) 🍲</h3>
+            <p>कई मसालों का एक आदर्श मिश्रण, जो पारंपरिक झारखंडी व्यंजनों के लिए एकदम सही है।</p>
+        </div>
+    </div>
+
+    <div class="container" id="contact">
+        <h2>📞 हमसे संपर्क करें</h2>
+        <p>अधिक जानकारी के लिए या ऑर्डर देने के लिए, हमें ईमेल करें या फोन करें।</p>
+        <p>ईमेल: example@jharkhandspice.com</p>
+        <p>फोन: +91 xxxxx-xxxxx</p>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 झारखंड स्पाइस। सभी अधिकार सुरक्षित।</p>
+        </div>
+    </footer>
+
+</body>
+</html>
